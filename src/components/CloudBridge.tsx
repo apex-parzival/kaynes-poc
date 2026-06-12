@@ -14,7 +14,7 @@ interface CloudService {
 /* ── AWS cloud SVG icon ─────────────────────────────────────────────────── */
 function CloudIcon({ className, style }: { className?: string, style?: React.CSSProperties }) {
   return (
-    <svg className={className} viewBox="0 0 40 28" fill="none">
+    <svg className={className} style={style} viewBox="0 0 40 28" fill="none">
       <path
         d="M32.5 11.5C32.5 11.5 32 7 27 7C22.5 7 21 10 21 10C21 10 19.5 8 16.5 8C12 8 10 12 10 12C10 12 6 12.5 6 17C6 21 9 22 9 22H32.5C32.5 22 37 21 37 17C37 13.5 34 11.5 32.5 11.5Z"
         stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"

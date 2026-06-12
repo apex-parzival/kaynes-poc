@@ -65,7 +65,7 @@ export default function CaptureThumb({
       
       {(item.kind as string) === 'video' && (item as any).durationSec != null && (
         <div className="absolute bottom-1.5 right-1.5 rounded bg-black/60 px-1.5 py-0.5 font-mono text-[9px] text-white/80">
-          {Math.floor(item.durationSec / 60)}:{String(item.durationSec % 60).padStart(2, '0')}
+          {Math.floor((item as any).durationSec / 60)}:{String((item as any).durationSec % 60).padStart(2, '0')}
         </div>
       )}
       
