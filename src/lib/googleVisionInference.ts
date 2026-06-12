@@ -31,7 +31,7 @@ export interface GoogleVisionResult {
 }
 
 // Provided API Key
-const GOOGLE_VISION_API_KEY = 'AIzaSyDWRdBOC5LDsP8ldCw9jZFCHsMDMP3s9HI';
+const GOOGLE_VISION_API_KEY = 'your_api_key';
 
 /**
  * Analyze image using Google Cloud Vision API
