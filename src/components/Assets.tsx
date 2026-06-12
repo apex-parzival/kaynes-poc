@@ -116,11 +116,11 @@ export default function Assets({ selectedAssetId, onClearSelect }: { selectedAss
 
   const handleMapDevice = (deviceId: string | number) => {
     if (!activeAsset) return;
-    mapDeviceToAsset(deviceId, activeAsset.id);
+    mapDeviceToAsset(Number(deviceId), activeAsset.id);
   };
 
   const handleUnmapDevice = (deviceId: string | number) => {
-    mapDeviceToAsset(deviceId, null);
+    mapDeviceToAsset(Number(deviceId), null);
   };
 
   // AI Summary simulation text generator

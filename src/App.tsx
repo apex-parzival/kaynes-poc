@@ -145,8 +145,6 @@ export default function App() {
   const unacknowledgedCount = notifications.filter(n => !n.acknowledged).length;
 
   /* ── Surface / border tokens ── */
-  const surface     = 'bg-ink-800 border-ink-600'
-  const surfaceDark = 'dark:bg-ink-800 dark:border-ink-600'
 
   const navItems = [
     { id: 'dashboard',    label: 'Dashboard',         icon: 'dashboard'    },

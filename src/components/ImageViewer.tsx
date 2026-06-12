@@ -15,8 +15,8 @@ export default function ImageViewer({ isOpen, item, deviceName, serial, onClose 
   // If item has a valid URL (like a blob or Supabase URL), use it. 
   // Otherwise, fallback to the deterministic image generator or sample video.
   let mediaUrl = (item as any).url;
-  if (!mediaUrl || mediaUrl.startsWith('blob:') && item.kind === 'video') {
-    if (item.kind === 'video') {
+  if (!mediaUrl || mediaUrl.startsWith('blob:') && (item.kind as string) === 'video') {
+    if ((item.kind as string) === 'video') {
       mediaUrl = 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4';
     } else {
       mediaUrl = getDeviceImageUrl(serial || deviceName, item.seed, item.label);

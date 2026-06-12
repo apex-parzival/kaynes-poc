@@ -12,7 +12,7 @@ interface CloudService {
 }
 
 /* ── AWS cloud SVG icon ─────────────────────────────────────────────────── */
-function CloudIcon({ className }: { className?: string }) {
+function CloudIcon({ className, style }: { className?: string, style?: React.CSSProperties }) {
   return (
     <svg className={className} viewBox="0 0 40 28" fill="none">
       <path

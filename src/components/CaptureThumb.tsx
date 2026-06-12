@@ -63,14 +63,14 @@ export default function CaptureThumb({
         </div>
       )}
       
-      {item.kind === 'video' && item.durationSec != null && (
+      {(item.kind as string) === 'video' && (item as any).durationSec != null && (
         <div className="absolute bottom-1.5 right-1.5 rounded bg-black/60 px-1.5 py-0.5 font-mono text-[9px] text-white/80">
           {Math.floor(item.durationSec / 60)}:{String(item.durationSec % 60).padStart(2, '0')}
         </div>
       )}
       
       {/* Label on hover (image) */}
-      {item.kind === 'image' && (
+      {(item.kind as string) === 'image' && (
         <div className="absolute bottom-0 left-0 right-0 px-2 py-2 text-[9px] text-white/90 opacity-0 group-hover:opacity-100 transition-opacity">
           {item.label}
         </div>
